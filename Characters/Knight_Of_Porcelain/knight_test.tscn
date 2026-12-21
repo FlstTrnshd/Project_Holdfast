@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bumwcmab6rau0"]
+
+[ext_resource type="PackedScene" uid="uid://y2n12mqtvuc6" path="res://Characters/Knight_Of_Porcelain/Knight_Test.glb" id="1_omlec"]
+
+[node name="Knight_Test" unique_id=541953713 instance=ExtResource("1_omlec")]
+
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(511757323) index="0" unique_id=85791729]
+bones/2/rotation = Quaternion(0.15850942, 1.4110131e-09, 1.4110049e-08, 0.9873575)
+bones/3/rotation = Quaternion(0.99669135, -4.208128e-08, 3.5506307e-07, 0.081280164)
+bones/4/rotation = Quaternion(0.0020124628, -8.784171e-12, -3.4021632e-09, 0.999998)
+bones/5/rotation = Quaternion(-2.3283236e-10, 5.3220533e-15, 3.239741e-15, 1)
+bones/6/rotation = Quaternion(0.99669135, 1.4039618e-08, -1.18460036e-07, 0.081280164)
+bones/7/rotation = Quaternion(0.0020124628, -8.786502e-12, -5.3213984e-09, 0.999998)
+bones/9/rotation = Quaternion(0.18205698, 1.17217056e-07, 6.510866e-08, 0.983288)
+bones/10/rotation = Quaternion(0.52586174, 1.01396324e-07, 3.134383e-07, 0.8505701)
+bones/12/rotation = Quaternion(0.5395366, 0.4570562, 0.5395366, -0.45705613)
+bones/13/rotation = Quaternion(-0.64897543, -0.009074576, -0.010636445, 0.7606809)
+bones/14/rotation = Quaternion(0.0064030634, -5.922003e-05, 0.037211355, 0.9992869)
+bones/15/rotation = Quaternion(0.5395366, -0.4570562, -0.5395366, -0.45705613)
+bones/16/rotation = Quaternion(-0.64897543, 0.009074576, 0.010636445, 0.7606809)
+bones/17/rotation = Quaternion(0.0064030634, 5.922003e-05, -0.037211355, 0.9992869)
